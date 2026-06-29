@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "linearsensitivity",
+  "version": "${version}",
+  "name": "LinearSensitivity",
+  "description": "Linear sensitivity which is sigma unlike cubic",
+  "authors": [
+    "Heiven (maintainer)",
+    "Itsuka_Hiro (goat)"
+  ],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/linearsensitivity/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "ww.linearsensitivity.client.Command"
+    ]
+  },
+  "mixins": [
+    "linearsensitivity.mixins.json"
+  ],
+  "depends": {
+
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "minecraft": ">=26.1"
+  }
+}
